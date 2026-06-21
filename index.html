@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Aroma – El sabor que te despierta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">☕ Café Aroma</div>
+    <ul class="nav-links">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-contenido">
+      <h1>El café que <span>despierta</span><br>tu mejor día</h1>
+      <p>Desde 1998, servimos los mejores granos de origen en el corazón de la ciudad. Cada taza, una experiencia.</p>
+      <a href="#menu" class="btn-primario">Ver nuestro menú</a>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section class="nosotros" id="nosotros">
+    <h2 class="seccion-titulo">Nuestra Historia</h2>
+    <p class="seccion-sub">Más de 25 años creando momentos especiales</p>
+    <div class="nosotros-grid">
+      <div class="nosotros-texto">
+        <p>Café Aroma nació de la pasión de dos amigos por el café de especialidad. Lo que comenzó como un pequeño quiosco en el mercado local se convirtió en el rincón favorito de miles de personas.</p>
+        <p>Trabajamos directamente con productores de Colombia, Etiopía y Guatemala para garantizar la mejor calidad en cada grano que llega a tu taza.</p>
+        <div class="stats">
+          <div class="stat"><strong>25+</strong><span>Años</span></div>
+          <div class="stat"><strong>12</strong><span>Orígenes</span></div>
+          <div class="stat"><strong>50k</strong><span>Clientes</span></div>
+        </div>
+      </div>
+      <div class="nosotros-imagen">☕</div>
+    </div>
+  </section>
+
+  <!-- Menú -->
+  <section class="menu" id="menu">
+    <h2 class="seccion-titulo">Nuestro Menú</h2>
+    <p class="seccion-sub">Elaborado con los mejores ingredientes</p>
+    <div class="menu-grid">
+      <div class="card-menu">
+        <div class="emoji">☕</div>
+        <h3>Espresso</h3>
+        <p>Shot concentrado de café de origen etíope, notas florales y cítricas.</p>
+        <div class="precio">$2.50</div>
+      </div>
+      <div class="card-menu">
+        <div class="emoji">🥛</div>
+        <h3>Cappuccino</h3>
+        <p>Espresso con leche vaporizada y una corona de espuma perfecta.</p>
+        <div class="precio">$4.00</div>
+      </div>
+      <div class="card-menu">
+        <div class="emoji">🧊</div>
+        <h3>Cold Brew</h3>
+        <p>Infusión en frío durante 18 horas. Suave, intenso y refrescante.</p>
+        <div class="precio">$4.50</div>
+      </div>
+      <div class="card-menu">
+        <div class="emoji">🍰</div>
+        <h3>Cheesecake</h3>
+        <p>Tarta de queso horneada con base de galleta y frutos rojos.</p>
+        <div class="precio">$5.00</div>
+      </div>
+      <div class="card-menu">
+        <div class="emoji">🥐</div>
+        <h3>Croissant</h3>
+        <p>Mantecoso y hojaldrado, horneado cada mañana en nuestra cocina.</p>
+        <div class="precio">$3.00</div>
+      </div>
+      <div class="card-menu">
+        <div class="emoji">🍫</div>
+        <h3>Mocha</h3>
+        <p>La unión perfecta del mejor espresso con chocolate belga.</p>
+        <div class="precio">$4.75</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contacto" id="contacto">
+    <h2 class="seccion-titulo">Encuéntranos</h2>
+    <p class="seccion-sub">Estamos aquí para servirte</p>
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <div class="dato"><span>📍</span><p>Av. Principal 123, Ciudad, País</p></div>
+        <div class="dato"><span>📞</span><p>+1 (555) 123-4567</p></div>
+        <div class="dato"><span>📧</span><p>hola@cafearoma.com</p></div>
+        <div class="dato"><span>🕗</span><p>Lun – Vie: 7:00 – 21:00<br>Sáb – Dom: 8:00 – 22:00</p></div>
+      </div>
+      <form class="contacto-form" onsubmit="enviarMensaje(event)">
+        <input type="text"  placeholder="Tu nombre"  required>
+        <input type="email" placeholder="Tu email"   required>
+        <textarea           placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 <span>Café Aroma</span>. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    function enviarMensaje(e) {
+      e.preventDefault();
+      alert("¡Mensaje enviado! Te contactaremos pronto.");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
